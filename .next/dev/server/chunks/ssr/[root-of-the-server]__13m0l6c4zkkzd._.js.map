@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/rc2ju/Desktop/GitHub/jk-website-2026-new/app/page.js"],"sourcesContent":["export default function Home() {\r\n  return (\r\n    <main className=\"content\">\r\n      <h2>websiteの最新情報</h2>\r\n      <p>最新の情報をご案内します。</p>\r\n    </main>\r\n  );\r\n}\r\n"],"names":["Home","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAKC,WAAU;;0BACd,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}

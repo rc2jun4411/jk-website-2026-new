@@ -1,0 +1,17 @@
+/* [project]/src/components/Footer.module.css [app-client] (css) */
+.Footer-module__S6Hkya__footer {
+  color: #0ff;
+  z-index: 1000;
+  background-color: #a89494e6;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  box-shadow: 0 -2px 5px #0000001a;
+}
+
+/*# sourceMappingURL=src_components_Footer_module_css_1igg3k2-ikub5._.single.css.map*/

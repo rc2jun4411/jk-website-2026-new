@@ -1,0 +1,39 @@
+C:\Users\rc2ju\Desktop\GitHub\jk-website-2026-new\memo-png\memo-2.txt
+ref 1. https://react.dev/learn 
+    2.1 https://github.com/react/create-react-app
+    2.2 https://react.dev/learn/creating-a-react-app
+
+2026-12-17
+actions:
+4.5 リポジトリの複製（jk-website-2026 to jk-website-2026-new）ok!
+
+5. 
+5.1 jk-website-2026:     per ref 1. # Getting Started with Create React App
+    C:\Users\rc2ju\Desktop\GitHub\jk-website-2026
+
+5.2 jk-website-2026-new: per ref 2.2 https://react.dev/learn/creating-a-react-app
+    中断、Next.jsのApp routerに変換する。
+
+    project folder/GitHub repository
+      C:\Users\rc2ju\Desktop\GitHub\jk-website-2026-new
+    
+5.3 Next.jsのApp routerに変換
+ask VScode Copilot 
+Q1:
+このpageはReactで作りましたが、Next.jsApp routerに変換できますか？
+A1:
+はい。Next.js App Routerへ移行しました。
+主な変更:
+app/layout.js、app/page.js、app/contact/page.js、app/projects/page.js
+を追加
+React RouterをNext.jsのnext/linkへ変更
+CRAのsrc/pagesをsrc/viewsへ移動して競合を解消
+Next.js用の依存関係とスクリプトへ更新
+npm run build成功（/、/contact、/projectsを静的生成）
+起動: npm run dev
+
+なお、npm installでは依存関係に高重大度の脆弱性が1件報告されています。
+既存のファイル変更やメモファイルの差分には触れていません。
+
+http://localhost:3000 表示ok!
+

@@ -1,5 +1,3 @@
-import './Header.css'; // 必要ならCSSを分けてもOK
-
 export default function Header() {
   return (
     <header className="top">
