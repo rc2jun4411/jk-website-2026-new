@@ -37,3 +37,5 @@ npm run build成功（/、/contact、/projectsを静的生成）
 
 http://localhost:3000 表示ok!
 GitHub 17th commit
+GitHub 18th commit
+GitHub 19th commit

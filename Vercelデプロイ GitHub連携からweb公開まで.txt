@@ -1,0 +1,88 @@
+Vercelデプロイ GitHub連携からweb公開まで
+2926-12-17
+
+ref 1. https://qiita.com/wa-chan222/items/400cc37d28319afe7d5e
+       【初心者向け】初めてのVercelデプロイ！GitHub連携から公開までを画像付きで解説
+
+ref 2. https://typescriptbook.jp/tutorials/vercel-deploy
+       Vercelにデプロイしてみよう
+
+デプロイとは、「作成したアプリをインターネット上で公開すること」です。
+
+
+ステップ1：GitHubへ最新コードをPushする
+まずは、自分のパソコンにある最新のコード（mainブランチ）をGitHubに送っておく必要があります。
+
+# mainブランチにいることを確認
+git checkout main
+
+# 最新の状態をGitHubへ送る
+git push origin main
+
+
+
+ステップ2：Vercelにサインアップする
+Vercel公式サイト にアクセスします。
+
+「Continue with GitHub」 という黒いボタンを押してください。
+
+GitHubの認証画面が出るので、承認（Authorize）します。
+
+※アンケートのような画面が出たら、「Hobby」（個人利用・無料）を選んでください。
+
+
+
+ステップ3：アプリを公開（デプロイ）する
+ログインすると「Dashboard（ダッシュボード）」が開きます。
+
+「Add New...」 という青いボタンを押し、「Project」 を選びます。
+
+「Import Git Repository」 という欄に、あなたのGitHubのリポジトリ名が出ているはずです。その横の 「Import」 ボタンを押します。
+
+
+
+ステップ4：プロジェクト設定を確認する
+リポジトリ選択後
+「Configure Project」という画面になります
+設定は何も変えなくてOKです。
+
+
+
+ステップ5：Deployボタンを押す
+一番下にある 「Deploy」（デプロイ）ボタンをポチッと押してください。
+するとVercelが自動的に、
+
+依存関係のインストール
+ビルド
+公開
+を実行してくれます
+
+
+デプロイ完了
+しばらく待つと、「Congratulations!」のような画面が表示されます。
+
+表示されたURLをクリックすると、自分のアプリが公開されていることを確認できます。
+
+例えば、
+
+「https://sample-app.vercel.app」
+
+のようなURLが発行されます。
+
+これで世界中の人がアクセスできる状態になります。
+
+まとめ
+今回はVercelを使ってアプリを公開する方法を紹介しました。
+
+手順を振り返ると、
+
+GitHubへ最新コードをPush
+VercelへGitHubログイン
+Projectを作成
+リポジトリをImport
+Deployボタンを押す
+たったこれだけでアプリを公開できます。
+
+私自身、初めてのデプロイで不安でしたが、思っていたよりもずっと簡単でした。
+
+これから初めてVercelを使う方の参考になれば幸いです。
