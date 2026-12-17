@@ -1,0 +1,79 @@
+GitHubドキュメント：リポジトリを複製する
+2026-12-17
+
+
+AI による概要
+
+フォークせずに履歴やブランチごと別リポジトリへ複製するには、
+GitHubドキュメント：  リポジトリを複製するの手順どおり、
+GitHub上で空の新規リポジトリを作成してから
+  ベアクローン（--bare）とミラープッシュ（--mirror）を実行します。
+
+基本手順（ミラー複製）
+
+1. GitHub.comで複製先の空のリポジトリを作成する（READMEなどは追加しない）。
+   at https://github.com/rc2jun4411
+2. コピー元をベアクローンする。bash
+   at VScode terminal,
+  git clone --bare https://github.com
+
+3. 作成したディレクトリに入り、複製先へミラープッシュする。bash
+cd OLD-REPOSITORY.git
+git push --mirror https://github.com
+
+4. 一時ローカルリポジトリを削除する。bash
+cd ..
+rm -rf OLD-REPOSITORY.git
+
+
+
+補足・応用
+
+• Git LFS を使う場合：git lfs fetch --all で取得後、git lfs push --all でミラー先へ送る。
+
+• 定期更新したい場合：git clone --mirror と git remote set-url --push origin を設定し、git fetch -p origin と git push --mirror で同期する。
+
+• 自分のPCで開発を始めたいだけの場合：GitHubドキュメント：リポジトリをクローンするのとおり git clone を使う。
+目的を教えてもらえれば、定期ミラー運用や LFS込みの手順、または 既存プロジェクトの移行コマンド に絞って整理できます。
+
+                            
+
+ウェブ検索結果
+
+
+リポジトリを複製する - GitHubドキュメント
+
+
+GitHub Docs
+https://docs.github.com › duplicating-a-repository
+リポジトリを複製する. リポジトリのミラーをフォークすることなく維持するには、特別なクローン コマンドを実行して、新しいリポジトリにミラープッシュします。
+
+リポジトリをクローンする - GitHubドキュメント
+
+
+GitHub Docs
+https://docs.github.com › cloning-a-repository
+リポジトリを複製するときは、コードスペースを作成するときに、 GitHub.com からローカル コンピューターまたはリモート仮想マシンにリポジトリをコピーします。
+• リポジトリのクローンについて
+• リポジトリをクローンする
+• 空のリポジトリをクローンする
+
+レポジトリの複製方法 #repository
+
+
+Qiita
+https://qiita.com › repository
+2023/11/27 — cloneする際に、 --mirror オプションを指定することで、完全なリモートリポジトリのコピーが可能です。全てのリモートブランチやリモートタグがローカル ...
+
+【Git / GitHub】リポジトリを作成してローカルにクローンする
+
+
+Zenn
+https://zenn.dev › divsawa › articles › 20251009_teachi...
+2025/10/10 — 1. GitHubでリポジトリを作成する · GitHubにログイン · Repositoriesタブを開く · 右上の「＋」 → New をクリック · 必要項目を入力. Repository name: 任意 ...
+• GitHubでリポジトリを作成してロ...
+• リポジトリURLをコピーする
+• ローカルにクローンする
+
+GitHub からリポジトリを複製する #技術書典
+

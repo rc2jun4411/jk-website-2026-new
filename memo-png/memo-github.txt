@@ -1,2 +1,0 @@
-ref 1. https://github.com/rc2jun4411/jk-website-2026 <= GitHub内に保存した、project folder
-    2. https://jk-website-2026-x.vercel.app/         <= Vercelにdeployした、domain web landing pageが表示できる。

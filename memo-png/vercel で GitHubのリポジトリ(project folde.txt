@@ -1,0 +1,42 @@
+vercel で GitHubのリポジトリ(project folder)と 連携方法？
+2026-12-16
+
+
+AI による概要
+
+VercelでGitHubと連携するには、GitHubアカウントでVercelにログイン（またはサインアップ）し、
+Import Git Repositoryから対象リポジトリを選んでDeployするのが一番かんたんです。
+
+基本の手順
+
+1. GitHubにコードをpushしておく（対象リポジトリを用意）
+
+2. Vercelでログイン / 連携許可
+	• 「Continue with GitHub」を選び、画面の案内に従って Authorize Vercel をクリック
+
+3. リポジトリをインポート
+	• ダッシュボードから Add New / New Project を開く
+	• 必要に応じて Add GitHub Account や権限追加を行い、All repositories 
+          または Only select repositories を選択
+
+4. 設定してDeploy
+	• プロジェクト名・フレームワーク・環境変数を確認し、Deploy を実行
+
+
+
+
+連携後にできること
+
+• 自動デプロイ：main/本番ブランチへのpushやPRマージで自動更新
+• プレビュー環境：プルリクエストごとに確認用URLが作成
+
+すでにVercelアカウントがある場合・つなぎ直す場合
+
+• 既存プロジェクトの連携変更：Project Settings > Git から再接続
+• 別アカウントへ切り替え：Account Settings > Authentication で一度解除してから再連携
+• ※Organization配下のリポジトリ連携はプラン条件（Pro以上など）に注意
+
+詳しい画面の流れは 
+ZennのGitHubからVercelへのデプロイ手順 や 
+Qiitaの初心者向けVercelデプロイ解説 も参考になります。
+

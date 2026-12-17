@@ -1,0 +1,14 @@
+C:\Users\rc2ju\Desktop\GitHub\jk-website-2026-new\memo-png\memo-2.txt
+ref 1. 
+
+2026-12-17
+actions:
+4.5 リポジトリの複製（jk-website-2026 to jk-website-2026-new）ok!
+
+5. React Page Routerを App Routerに変更する。
+5.1 jk-website-2026:     React Page Router
+    C:\Users\rc2ju\Desktop\GitHub\jk-website-2026
+
+5.2 jk-website-2026-new: React App Router
+    C:\Users\rc2ju\Desktop\GitHub\jk-website-2026-new
+

@@ -1,0 +1,67 @@
+C:\Users\rc2ju\Desktop\GitHub\jk-website-2026-new\memo-png\memo-1.txt
+ref 1. C:\Users\rc2ju\Desktop\GitHub
+         \jk-website-2026-new\memo-png\GitHubドキュメント：リポジトリを複製する.txt
+
+2026-12-17
+actions:
+基本手順（ミラー複製）
+1.GitHub.comで複製先の空のリポジトリ"jk-website-2026-new" を作成する
+  at GitHub per ref 1.,
+  https://github.com/rc2jun4411/jk-website-2026-new
+
+2.コピー元をベアクローンする。
+at VScode terminal,
+  git clone --bare https://github.com/rc2jun4411/jk-website-2026 
+
+3. 作成したディレクトリに入り、複製先へミラープッシュする。
+at VScode terminal,
+cd "jk-website-2026"
+git push --mirror https://github.com
+
+4. 確認
+4.1 GitHub, https://github.com/rc2jun4411/jk-website-2026-new ok!!
+4.2 VScode, 左真上folder iconをclick, clone dipositoryをclick
+            jk-website-2026-newをselect =>VScodeのExplorerに
+            dipositoryの内容が展開される。ok!!
+4.3 Browser rendinng
+at VScode terminal,
+PS C:\Users\rc2ju\Desktop\GitHub\jk-website-2026-new> npm start 
+  > jk-website-2026@0.1.0 start
+  > react-scripts start
+error;
+'react-scripts' は、内部コマンドまたは外部コマンド、
+操作可能なプログラムまたはバッチ ファイルとして認識されていません。
+
+4.4 cd jk-website-2026
+  > npm start
+> jk-website-2026@0.1.0 start
+> react-scripts start
+
+Browserslist: browsers data (caniuse-lite) is 12 months old. Please run:
+  npx update-browserslist-db@latest
+  ...
+Starting the development server...
+Compiled successfully!
+
+You can now view jk-website-2026 in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://192.168.56.1:3000
+
+Note that the development build is not optimized.  
+To create a production build, use npm run build.
+
+webpack compiled successfully
+Compiling...
+Compiled successfully! => http://localhost:3000 表示ok!
+
+4.5 cd jk-website-2026-new
+node_modulesが無い、
+リポジトリをクローンした直後に node_modules フォルダがないのは
+正常な状態 です。
+VS Codeのターミナルで 
+ > npm install を実行すると自動的に作成されます。
+ 
+ > npm start
+ > http://localhost:3000 表示ok!
+ 
