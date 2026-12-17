@@ -36,4 +36,4 @@ npm run build成功（/、/contact、/projectsを静的生成）
 既存のファイル変更やメモファイルの差分には触れていません。
 
 http://localhost:3000 表示ok!
-
+GitHub 17th commit

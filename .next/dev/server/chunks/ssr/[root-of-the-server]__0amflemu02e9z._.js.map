@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/rc2ju/Desktop/GitHub/jk-website-2026-new/app/contact/page.js"],"sourcesContent":["import Contact from '../../src/views/Contact';\r\n\r\nexport const metadata = {\r\n  title: 'お問い合わせ | JK Website 2026',\r\n};\r\n\r\nexport default function ContactPage() {\r\n  return <Contact />;\r\n}\r\n"],"names":["metadata","title","ContactPage"],"mappings":";;;;;;;AAAA;;;AAEO,MAAMA,WAAW;IACtBC,OAAO;AACT;AAEe,SAASC;IACtB,qBAAO,8OAAC,kIAAO;;;;;AACjB"}},
+    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/rc2ju/Desktop/GitHub/jk-website-2026-new/src/views/Contact.js"],"sourcesContent":["export default function Contact() {\r\n  return (\r\n    <main className=\"content\">\r\n      <h2>お問い合わせ</h2>\r\n      <p>ご質問やご意見がありましたら、お気軽にご連絡ください。</p>\r\n    </main>\r\n  );\r\n}\r\n"],"names":["Contact","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAKC,WAAU;;0BACd,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}

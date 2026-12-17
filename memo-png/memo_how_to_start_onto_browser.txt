@@ -1,32 +1,24 @@
-How to start "jk-website-2026"
+How to start "jk-website-2026-new"
 2026-12-15
 
 C:\Users\rc2ju\Desktop\www\NEXTJS_working
   \jk-website-2026\memo-png\memo_how_to_start_onto_browser.txt
 
-1. at terminal > npm start
-PS C:\Users\rc2ju\Documents\www\NEXTJS_working\jk-website-2026> npm start     
+1. at terminal > npm run dev
+PS C:\Users\rc2ju\Documents\www\NEXTJS_working\jk-website-2026-new> npm run dev     
+> jk-website-2026@0.1.0 dev
+> next dev
 
-> jk-website-2026@0.1.0 start
-> react-scripts start
+▲ Next.js 16.5.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+✓ Ready in 1018ms
+✓ Running next.config took 53ms
 
-(node:24128) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 
-'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
-(Use `node --trace-deprecation ...` to show where the warning was created)
-(node:24128) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 
-'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
-Starting the development server...
-Compiled successfully!
-
-You can now view jk-website-2026 in the browser.
-
-  Local:            http://localhost:3000     NG <= "Ctrl + click"　で　"folder "EXTJS_working" が開く
-  On Your Network:  http://192.168.56.1:3000  OK <= "Ctrl + click"　で Browserが開く
-
-Note that the development build is not optimized.
-To create a production build, use npm run build.
-
-webpack compiled successfully
+✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable.
+✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable.
+○ Compiling / ...
+ GET / 200 in 1190ms (next.js: 635ms, application-code: 556ms)
 
 2. "Ctrl + click(On Your Network:  http://192.168.56.1:3000)"　で Browserが開く
                                     ↑ここを ctrl + click
